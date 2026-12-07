@@ -1,0 +1,33 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions: {}
+jobs:
+  test:
+    runs-on: macos-latest
+    permissions:
+      contents: read
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Tap the checkout
+        run: brew tap yykamei/tap "$PWD"
+
+      - name: Trust the tap
+        run: brew trust yykamei/tap
+
+      - name: Audit the formula
+        run: brew audit --strict --online yykamei/tap/thwack
+
+      - name: Install and test
+        run: |
+          brew install yykamei/tap/thwack
+          brew test yykamei/tap/thwack
+
+      - name: Check the installed binary
+        run: thwack --version
