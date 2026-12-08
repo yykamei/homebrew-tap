@@ -1,19 +1,19 @@
 class Thwack < Formula
   desc "Command-line file finder inspired by GitHub's Go to file"
   homepage "https://github.com/yykamei/thwack"
-  url "https://github.com/yykamei/thwack/releases/download/v0.13.0/thwack-x86_64-unknown-linux-gnu.tar.gz"
-  sha256 "e9623bdcbc67ccee29486205ad9a97e2d5f88095de473d9caa5cfa8a67b0ff81"
+  url "https://github.com/yykamei/thwack/releases/download/v0.13.1/thwack-x86_64-unknown-linux-gnu.tar.gz"
+  sha256 "f7156cda59e893fb0796850198eeff0cd7a485c8a6ae6436af17abf8b62b3511"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/yykamei/thwack/releases/download/v0.13.0/thwack-aarch64-apple-darwin.tar.gz"
-      sha256 "019fc24b5962e540177cf12f2fe21b5c8ae6b43f3d105e33838ecd2166b2b61b"
+      url "https://github.com/yykamei/thwack/releases/download/v0.13.1/thwack-aarch64-apple-darwin.tar.gz"
+      sha256 "8c336fb2d54770b97b0e9e86a2ac5d4762bb2011691628f344e463e9374c62cc"
     end
 
     on_intel do
-      url "https://github.com/yykamei/thwack/releases/download/v0.13.0/thwack-x86_64-apple-darwin.tar.gz"
-      sha256 "06ccfe1f2aeaa69b424074e69e34e4dd793f79c0bfa646eadba30ccec8411f69"
+      url "https://github.com/yykamei/thwack/releases/download/v0.13.1/thwack-x86_64-apple-darwin.tar.gz"
+      sha256 "efd40d38819d2f31662e89f0fc5ca133dde1382605c86a160d361362a3c75185"
     end
   end
 
